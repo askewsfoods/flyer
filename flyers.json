@@ -2,27 +2,6 @@
   "note": "Updated automatically by the flyer robot - see website.py",
   "flyers": [
     {
-      "label": "Askews-Flyer_Nov15-21",
-      "button": "November 15-21 (.PDF)",
-      "pdf": "https://www.askewsfoods.com/s/Askews-Flyer_Nov15-21_LowRes.pdf",
-      "images": [
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587972257-PT1FQW451LYSDL1QU0K9/01.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587972280-7C8WKHLNVR0TY091OSZH/02.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587973639-MH6TH73PGLFIBP647RPE/03.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587973691-R631VY88DCWKW1QQWPMI/04.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587974819-6TUMU3NZIO5BRMGR3Z2O/05.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587975076-MZN8S9MQ4VI436JKZOEB/06.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587976096-IMWHC4U44WSANTZS1JE8/07.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587976441-RD633IZPQ4VM8RJ8VFJ5/08.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587977413-1UFTCKDY2MY31H676VTN/09.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587977740-NBNSPRYNH7LSRYWOMCZR/10.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587978567-E0IJKA0OUQO1VKXDY6Z7/11.jpg?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/5a3adea14c326d39f2344069/1794587978988-8ETBQOVT7WR0TR8K3W7M/12.jpg?format=1500w"
-      ],
-      "show_from": "2026-11-13T03:00:00Z",
-      "show_until": "2026-11-22T04:30:00Z"
-    },
-    {
       "label": "Askews-Flyer_Nov22-28",
       "button": "November 22-28 (.PDF)",
       "pdf": "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/files/34c96e90-1d2f-08e3-c88f-19ff917283f4/Askews_Flyer_Nov22_28_LowRes.pdf",
@@ -63,6 +42,27 @@
       ],
       "show_from": "2026-11-27T03:00:00Z",
       "show_until": "2026-12-06T04:30:00Z"
+    },
+    {
+      "label": "Askews-Flyer_Dec6-12",
+      "button": "December 6-12 (.PDF)",
+      "pdf": "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/files/e50e848b-7137-7653-fd17-1f7f0fa04886/Askews_Flyer_Dec6_12_LowRes.pdf",
+      "images": [
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/497268b0-87e0-8e01-3857-9b5707fe889a.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/e0875f80-6d4d-f07f-d315-dee1ba5afbbc.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/864421fd-062c-2522-92ea-a6b681b43311.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/921c6ce0-786d-42f1-5094-f042fd73e6a1.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/53d9b42b-d788-e2d8-2e3c-a492338d8dca.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/d8940631-ef2b-c186-2139-a1c026e30d14.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/4ed6266f-7012-f7cb-623e-b0f78a804e47.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/a62ff267-0926-b1a3-0bc6-5213fecaf22b.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/fc0ba9b6-6f43-dcd8-4077-ebaa3786e5c8.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/f7f78fea-cfee-e7d0-cab2-66acfc77819b.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/38eb47eb-d2da-a9bd-194e-1b761860012e.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/b2e47c85-fec1-a81b-6743-2e0cd3c2b1b3.jpg"
+      ],
+      "show_from": "2026-12-04T03:00:00Z",
+      "show_until": "2026-12-13T04:30:00Z"
     }
   ]
 }
