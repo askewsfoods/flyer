@@ -2,27 +2,6 @@
   "note": "Updated automatically by the flyer robot - see website.py",
   "flyers": [
     {
-      "label": "Askews-Flyer_Nov22-28",
-      "button": "November 22-28 (.PDF)",
-      "pdf": "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/files/34c96e90-1d2f-08e3-c88f-19ff917283f4/Askews_Flyer_Nov22_28_LowRes.pdf",
-      "images": [
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/d97f0182-dc02-64f5-2882-9cbfbcb0ba2a.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/7fe5ed67-5634-927b-2072-9d2abdd7813f.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/7d219dd4-a730-62e6-b1fa-b0188466ef04.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/7071604e-7600-892d-1de8-cc9821b2308f.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/53e9f9d6-3d55-7d56-efcd-b2cf5937d46e.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/a0a148ef-953d-1e9c-1d38-c4f0c0bd8db5.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/6bdd622a-8b59-fb44-96d9-265fd63d0902.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/7404d481-9d12-c63c-421f-321fb7003196.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/a0979f2c-7c30-628c-51a4-911ab5b596ad.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/889d1746-a3bf-291a-f143-de8d7e668a22.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/dc4cf256-1efe-4eef-fa74-7a766f98182d.jpg",
-        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/94a016ba-127f-a983-bf71-54b71f612d5f.jpg"
-      ],
-      "show_from": "2026-11-20T03:00:00Z",
-      "show_until": "2026-11-29T04:30:00Z"
-    },
-    {
       "label": "Askews-Flyer_Nov29-Dec5",
       "button": "November 29-December 5 (.PDF)",
       "pdf": "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/files/c94f49a6-5623-89d0-e4b8-ea884ce22a64/Askews_Flyer_Nov29_Dec5_LowRes.01.pdf",
@@ -63,6 +42,27 @@
       ],
       "show_from": "2026-12-04T03:00:00Z",
       "show_until": "2026-12-13T04:30:00Z"
+    },
+    {
+      "label": "Askews-Flyer_Dec13-19",
+      "button": "December 13-19 (.PDF)",
+      "pdf": "https://askewsfoods.github.io/flyer/pdf/Askews-Flyer_Dec13-19_LowRes.pdf",
+      "images": [
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/e57e3ae0-089b-8a32-d329-a6abc548b939.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/7a2bbd4b-9aa7-1dd7-f137-a51e56cfe56c.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/8feece14-ad8c-417a-381d-ddfa4806fd69.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/8df2cb7a-5add-6c1c-95fe-f5bd49a62877.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/b293e925-6f68-a6bb-1483-194312d219d7.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/1cde518a-4573-ccdc-7d5f-abc1308bf4c6.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/998407d7-99c5-4fe9-82f1-257f98774947.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/cd13ccbe-d02c-9c5d-058f-a9cd13e95c46.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/9172f55e-f252-6ace-66aa-598563bd7c7c.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/12c521fc-2f22-3d1b-b026-bfad01e08b15.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/93549120-6f22-76da-147d-4edacd201ee8.jpg",
+        "https://mcusercontent.com/218c6271b3b213b6b3ad5e5eb/images/24a83aab-6490-8f51-f555-9e62a443b5c9.jpg"
+      ],
+      "show_from": "2026-12-11T03:00:00Z",
+      "show_until": "2026-12-20T04:30:00Z"
     }
   ]
 }
